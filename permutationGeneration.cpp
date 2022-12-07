@@ -31,6 +31,10 @@ void heapPermutation(int a[], int size, int n)
 
 int main()
 {
+	// #ifndef ONLINE_JUDGE
+    // freopen("input.txt", "r", stdin);
+    // freopen("output.txt", "w", stdout);
+    // #endif
 	int n;
 	int arr[30];
 	cin >> n ;

@@ -143,10 +143,6 @@ void tsp(int adj[N][N])
 {
     int curr_path[N+1];
  
-    // Calculate initial lower bound for the root node
-    // using the formula 1/2 * (sum of first min +
-    // second min) for all edges.
-    // Also initialize the curr_path and visited array
     int curr_bound = 0;
     memset(curr_path, -1, sizeof(curr_path));
     memset(visited, 0, sizeof(curr_path));

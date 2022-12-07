@@ -126,6 +126,10 @@ void run()
 }
 int main(void)
 {
+    // #ifndef ONLINE_JUDGE
+    // freopen("input.txt", "r", stdin);
+    // freopen("output.txt", "w", stdout);
+    // #endif
     root = NULL;
     run();
     return 0;
