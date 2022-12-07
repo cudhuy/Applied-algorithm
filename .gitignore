@@ -1,3 +1,7 @@
 inout.txt
+<<<<<<< HEAD
 output.txt
 *.exe
+=======
+output.txt
+>>>>>>> 1ccf833b32cb724c451d0342fc0d9329b1c8523f
