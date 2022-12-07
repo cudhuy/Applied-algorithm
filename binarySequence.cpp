@@ -36,6 +36,10 @@ void generateAllBinaryStrings(int n, int arr[], int i)
 // Driver Code
 int main()
 {
+    // #ifndef ONLINE_JUDGE
+    // freopen("input.txt", "r", stdin);
+    // freopen("output.txt", "w", stdout);
+    // #endif
     int n = 4;
  
     int arr[n];

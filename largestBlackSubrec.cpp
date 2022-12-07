@@ -52,6 +52,10 @@ int max_hcn(int A[MAXA][MAXA]){
 }
 
 int main(){
+    // #ifndef ONLINE_JUDGE
+    // freopen("input.txt", "r", stdin);
+    // freopen("output.txt", "w", stdout);
+    // #endif
     cin >> n >> m;
     int a[MAXA][MAXA];
     for(int i = 0; i < n; i++){
